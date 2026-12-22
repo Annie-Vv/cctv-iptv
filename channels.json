@@ -1,0 +1,2554 @@
+{
+ "channels": [
+  {
+   "name": "CCTV1",
+   "tvg_id": "CCTV1",
+   "logo": "https://live.fanmingming.cn/tv/CCTV1.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.151:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV2",
+   "tvg_id": "CCTV2",
+   "logo": "https://live.fanmingming.cn/tv/CCTV2.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.152:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV3",
+   "tvg_id": "CCTV3",
+   "logo": "https://live.fanmingming.cn/tv/CCTV3.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.153:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV4",
+   "tvg_id": "CCTV4",
+   "logo": "https://live.fanmingming.cn/tv/CCTV4.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.96:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV5",
+   "tvg_id": "CCTV5",
+   "logo": "https://live.fanmingming.cn/tv/CCTV5.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://122.136.195.178:8085/hls/5/index.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://101.35.240.114:88/live.php?id=CCTV5",
+     "fail": 0,
+     "h": 720,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "CCTV5+",
+   "tvg_id": "CCTV5+",
+   "logo": "https://live.fanmingming.cn/tv/CCTV5+.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.155:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV6",
+   "tvg_id": "CCTV6",
+   "logo": "https://live.fanmingming.cn/tv/CCTV6.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.156:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV7",
+   "tvg_id": "CCTV7",
+   "logo": "https://live.fanmingming.cn/tv/CCTV7.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.157:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV8",
+   "tvg_id": "CCTV8",
+   "logo": "https://live.fanmingming.cn/tv/CCTV8.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://122.136.195.178:8085/hls/8/index.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://221.7.175.154:8445/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "CCTV9",
+   "tvg_id": "CCTV9",
+   "logo": "https://live.fanmingming.cn/tv/CCTV9.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://221.7.175.154:8445/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://101.35.240.114:88/live.php?id=CCTV9",
+     "fail": 0,
+     "h": 720,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "CCTV10",
+   "tvg_id": "CCTV10",
+   "logo": "https://live.fanmingming.cn/tv/CCTV10.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://183.94.146.79:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://101.35.240.114:88/live.php?id=CCTV10",
+     "fail": 0,
+     "h": 720,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "CCTV11",
+   "tvg_id": "CCTV11",
+   "logo": "https://live.fanmingming.cn/tv/CCTV11.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.245.251:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV12",
+   "tvg_id": "CCTV12",
+   "logo": "https://live.fanmingming.cn/tv/CCTV12.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.162:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV13",
+   "tvg_id": "CCTV13",
+   "logo": "https://live.fanmingming.cn/tv/CCTV13.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.93:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV14",
+   "tvg_id": "CCTV14",
+   "logo": "https://live.fanmingming.cn/tv/CCTV14.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.164:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV15",
+   "tvg_id": "CCTV15",
+   "logo": "https://live.fanmingming.cn/tv/CCTV15.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.245.252:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV16",
+   "tvg_id": "CCTV16",
+   "logo": "https://live.fanmingming.cn/tv/CCTV16.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.98:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "CCTV17",
+   "tvg_id": "CCTV17",
+   "logo": "https://live.fanmingming.cn/tv/CCTV17.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.245.238:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CCTV4K",
+   "tvg_id": "CCTV4K",
+   "logo": "https://live.fanmingming.cn/tv/CCTV4K.png",
+   "group": "央视",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.101:9000",
+     "fail": 0,
+     "h": 2160,
+     "codec": "hevc",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://106.59.3.189:55555/rtp/239.200.200.202:8784",
+     "fail": 0,
+     "h": 2160,
+     "codec": "hevc",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://124.235.218.154:8800/rtp/239.37.0.34:5540",
+     "fail": 0,
+     "h": 2160,
+     "codec": "hevc",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "三沙卫视",
+   "tvg_id": "三沙卫视",
+   "logo": "https://live.fanmingming.cn/tv/三沙卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.74:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://183.11.239.36:808/hls/76/index.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "东南卫视",
+   "tvg_id": "东南卫视",
+   "logo": "https://live.fanmingming.cn/tv/东南卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.252.190:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "东方卫视",
+   "tvg_id": "东方卫视",
+   "logo": "https://live.fanmingming.cn/tv/东方卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.186:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "云南卫视",
+   "tvg_id": "云南卫视",
+   "logo": "https://live.fanmingming.cn/tv/云南卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.60:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "兵团卫视",
+   "tvg_id": "兵团卫视",
+   "logo": "https://live.fanmingming.cn/tv/兵团卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://221.7.175.154:8445/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "内蒙古卫视",
+   "tvg_id": "内蒙古卫视",
+   "logo": "https://live.fanmingming.cn/tv/内蒙古卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://8.138.214.88:1905/proxy/nmtv-satellite.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "内蒙古蒙语卫视",
+   "tvg_id": "内蒙古蒙语卫视",
+   "logo": "https://live.fanmingming.cn/tv/内蒙古蒙语卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://8.138.214.88:1905/proxy/nmtv-mongolian-satellite.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://8.138.7.223/so/tool/live/20261205082241_00014.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "北京卫视",
+   "tvg_id": "北京卫视",
+   "logo": "https://live.fanmingming.cn/tv/北京卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.184:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "厦门卫视",
+   "tvg_id": "厦门卫视",
+   "logo": "https://live.fanmingming.cn/tv/厦门卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://120.40.39.246:352/newlive/live/hls/28/live.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "吉林卫视",
+   "tvg_id": "吉林卫视",
+   "logo": "https://live.fanmingming.cn/tv/吉林卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.201:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "四川卫视",
+   "tvg_id": "四川卫视",
+   "logo": "https://live.fanmingming.cn/tv/四川卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.91:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "天津卫视",
+   "tvg_id": "天津卫视",
+   "logo": "https://live.fanmingming.cn/tv/天津卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.185:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "宁夏卫视",
+   "tvg_id": "宁夏卫视",
+   "logo": "https://live.fanmingming.cn/tv/宁夏卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "安多卫视",
+   "tvg_id": "安多卫视",
+   "logo": "https://live.fanmingming.cn/tv/安多卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://8.138.214.88:1905/relay/qinghai-amdo.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "安徽卫视",
+   "tvg_id": "安徽卫视",
+   "logo": "https://live.fanmingming.cn/tv/安徽卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.245.196:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "山东卫视",
+   "tvg_id": "山东卫视",
+   "logo": "https://live.fanmingming.cn/tv/山东卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.195:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "山东教育卫视",
+   "tvg_id": "山东教育卫视",
+   "logo": "https://live.fanmingming.cn/tv/山东教育卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "山西卫视",
+   "tvg_id": "山西卫视",
+   "logo": "https://live.fanmingming.cn/tv/山西卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "广东卫视",
+   "tvg_id": "广东卫视",
+   "logo": "https://live.fanmingming.cn/tv/广东卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.252.189:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "广西卫视",
+   "tvg_id": "广西卫视",
+   "logo": "https://live.fanmingming.cn/tv/广西卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.54:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "新疆卫视",
+   "tvg_id": "新疆卫视",
+   "logo": "https://live.fanmingming.cn/tv/新疆卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "江苏卫视",
+   "tvg_id": "江苏卫视",
+   "logo": "https://live.fanmingming.cn/tv/江苏卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.181:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "江西卫视",
+   "tvg_id": "江西卫视",
+   "logo": "https://live.fanmingming.cn/tv/江西卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.252.225:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "河北卫视",
+   "tvg_id": "河北卫视",
+   "logo": "https://live.fanmingming.cn/tv/河北卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.252.199:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "河南卫视",
+   "tvg_id": "河南卫视",
+   "logo": "https://live.fanmingming.cn/tv/河南卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.202:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "浙江卫视",
+   "tvg_id": "浙江卫视",
+   "logo": "https://live.fanmingming.cn/tv/浙江卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.182:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "海南卫视",
+   "tvg_id": "海南卫视",
+   "logo": "https://live.fanmingming.cn/tv/海南卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.203:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "深圳卫视",
+   "tvg_id": "深圳卫视",
+   "logo": "https://live.fanmingming.cn/tv/深圳卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.188:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "湖北卫视",
+   "tvg_id": "湖北卫视",
+   "logo": "https://live.fanmingming.cn/tv/湖北卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.193:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "湖南卫视",
+   "tvg_id": "湖南卫视",
+   "logo": "https://live.fanmingming.cn/tv/湖南卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.101:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "甘肃卫视",
+   "tvg_id": "甘肃卫视",
+   "logo": "https://live.fanmingming.cn/tv/甘肃卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.94:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "西藏卫视",
+   "tvg_id": "西藏卫视",
+   "logo": "https://live.fanmingming.cn/tv/西藏卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://8.138.214.88:1905/relay/xizang-satellite.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "西藏藏语卫视",
+   "tvg_id": "西藏藏语卫视",
+   "logo": "https://live.fanmingming.cn/tv/西藏藏语卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://8.138.214.88:1905/relay/xizang-tibetan.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "贵州卫视",
+   "tvg_id": "贵州卫视",
+   "logo": "https://live.fanmingming.cn/tv/贵州卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.245.198:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "辽宁卫视",
+   "tvg_id": "辽宁卫视",
+   "logo": "https://live.fanmingming.cn/tv/辽宁卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.245.197:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "重庆卫视",
+   "tvg_id": "重庆卫视",
+   "logo": "https://live.fanmingming.cn/tv/重庆卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.92:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "陕西卫视",
+   "tvg_id": "陕西卫视",
+   "logo": "https://live.fanmingming.cn/tv/陕西卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.76:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://101.35.240.114:88/live.php?id=陕西卫视",
+     "fail": 0,
+     "h": 720,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "青海卫视",
+   "tvg_id": "青海卫视",
+   "logo": "https://live.fanmingming.cn/tv/青海卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.132:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://8.138.214.88:1905/relay/qinghai-qhws.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "黑龙江卫视",
+   "tvg_id": "黑龙江卫视",
+   "logo": "https://live.fanmingming.cn/tv/黑龙江卫视.png",
+   "group": "卫视",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.200:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CETV1",
+   "tvg_id": "CETV1",
+   "logo": "https://live.fanmingming.cn/tv/CETV1.png",
+   "group": "教育·新闻",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-1-HQ/G_CETV-1-HQ.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.245.192:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CETV2",
+   "tvg_id": "CETV2",
+   "logo": "https://live.fanmingming.cn/tv/CETV2.png",
+   "group": "教育·新闻",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-2/G_CETV-2.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://110.40.170.5:8890/diai/live_iptv.php?id=42&token=sfjfd78tfk",
+     "fail": 0,
+     "h": 720,
+     "codec": "hevc",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "CETV4",
+   "tvg_id": "CETV4",
+   "logo": "https://live.fanmingming.cn/tv/CETV4.png",
+   "group": "教育·新闻",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.252.254:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-4/G_CETV-4.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CGTN俄语",
+   "tvg_id": "CGTN俄语",
+   "logo": "https://live.fanmingming.cn/tv/CGTN俄语.png",
+   "group": "教育·新闻",
+   "lines": [
+    {
+     "url": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "CGTN法语",
+   "tvg_id": "CGTN法语",
+   "logo": "https://live.fanmingming.cn/tv/CGTN法语.png",
+   "group": "教育·新闻",
+   "lines": [
+    {
+     "url": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "CGTN纪录",
+   "tvg_id": "CGTN纪录",
+   "logo": "https://live.fanmingming.cn/tv/CGTN纪录.png",
+   "group": "教育·新闻",
+   "lines": [
+    {
+     "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "CGTN英语",
+   "tvg_id": "CGTN英语",
+   "logo": "https://live.fanmingming.cn/tv/CGTN英语.png",
+   "group": "教育·新闻",
+   "lines": [
+    {
+     "url": "https://english-livebkali.cgtn.com/live/encgtn_1.m3u8",
+     "fail": 0,
+     "h": 720,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "凤凰卫视中文台",
+   "tvg_id": "凤凰卫视中文台",
+   "logo": "https://live.fanmingming.cn/tv/凤凰卫视中文台.png",
+   "group": "教育·新闻",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.134:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "凤凰卫视资讯台",
+   "tvg_id": "凤凰卫视资讯台",
+   "logo": "https://live.fanmingming.cn/tv/凤凰卫视资讯台.png",
+   "group": "教育·新闻",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.135:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "动漫秀场",
+   "tvg_id": "动漫秀场",
+   "logo": "https://live.fanmingming.cn/tv/动漫秀场.png",
+   "group": "少儿",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.70:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://1.192.242.60:8188/rtp/239.16.20.40:10400",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "卡酷少儿",
+   "tvg_id": "卡酷少儿",
+   "logo": "https://live.fanmingming.cn/tv/卡酷少儿.png",
+   "group": "少儿",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.81:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KAKU/G_KAKU.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "哈哈炫动",
+   "tvg_id": "哈哈炫动",
+   "logo": "https://live.fanmingming.cn/tv/哈哈炫动.png",
+   "group": "少儿",
+   "lines": [
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XUANDONG/G_XUANDONG.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://180.165.56.206:4022/rtp/233.18.204.54:5140",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "早期教育",
+   "tvg_id": "早期教育",
+   "logo": "https://live.fanmingming.cn/tv/早期教育.png",
+   "group": "少儿",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.202:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "金色学堂",
+   "tvg_id": "金色学堂",
+   "logo": "https://live.fanmingming.cn/tv/金色学堂.png",
+   "group": "少儿",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.75:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "金鹰卡通",
+   "tvg_id": "金鹰卡通",
+   "logo": "https://live.fanmingming.cn/tv/金鹰卡通.png",
+   "group": "少儿",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.107:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8",
+     "fail": 0,
+     "h": 576,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "name": "CHC动作电影",
+   "tvg_id": "CHC动作电影",
+   "logo": "https://live.fanmingming.cn/tv/CHC动作电影.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.252.243:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://113.26.251.182:8009/hls/83/index.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://110.40.170.5:8890/diai/live_iptv.php?id=50&token=sfjfd78tfk",
+     "fail": 0,
+     "h": 720,
+     "codec": "hevc",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "CHC家庭影院",
+   "tvg_id": "CHC家庭影院",
+   "logo": "https://live.fanmingming.cn/tv/CHC家庭影院.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.252.241:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://110.40.170.5:8890/diai/live_iptv.php?id=51&token=sfjfd78tfk",
+     "fail": 0,
+     "h": 720,
+     "codec": "hevc",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "CHC影迷电影",
+   "tvg_id": "CHC影迷电影",
+   "logo": "https://live.fanmingming.cn/tv/CHC影迷电影.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.245.242:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://110.40.170.5:8890/diai/live_iptv.php?id=52&token=sfjfd78tfk",
+     "fail": 0,
+     "h": 720,
+     "codec": "hevc",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "世界地理",
+   "tvg_id": "世界地理",
+   "logo": "https://live.fanmingming.cn/tv/世界地理.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.57:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "中国天气",
+   "tvg_id": "中国天气",
+   "logo": "https://live.fanmingming.cn/tv/中国天气.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.61:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "乐游",
+   "tvg_id": "乐游",
+   "logo": "https://live.fanmingming.cn/tv/乐游.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.68:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "兵器科技",
+   "tvg_id": "兵器科技",
+   "logo": "https://live.fanmingming.cn/tv/兵器科技.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.59:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://120.238.84.45:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://183.11.239.36:808/hls/21/index.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "天元围棋",
+   "tvg_id": "天元围棋",
+   "logo": "https://live.fanmingming.cn/tv/天元围棋.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.253.2:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "央视台球",
+   "tvg_id": "央视台球",
+   "logo": "https://live.fanmingming.cn/tv/央视台球.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.58:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://47.97.252.137:8088/daili/ystq.m3u8?line=0",
+     "fail": 0,
+     "h": 720,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "央视文化精品",
+   "tvg_id": "央视文化精品",
+   "logo": "https://live.fanmingming.cn/tv/央视文化精品.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.56:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://47.97.252.137:8088/daili/ysjp.m3u8?line=0",
+     "fail": 0,
+     "h": 720,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "女性时尚",
+   "tvg_id": "女性时尚",
+   "logo": "https://live.fanmingming.cn/tv/女性时尚.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.55:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://111.61.236.247:9081/hls/59/index.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://183.11.239.36:808/hls/12/index.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "快乐垂钓",
+   "tvg_id": "快乐垂钓",
+   "logo": "https://live.fanmingming.cn/tv/快乐垂钓.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.5:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "怀旧剧场",
+   "tvg_id": "怀旧剧场",
+   "logo": "https://live.fanmingming.cn/tv/怀旧剧场.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.53:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://221.7.49.226:50085/tsfile/live/0017_6.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://111.61.236.247:9081/hls/67/index.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "文物宝库",
+   "tvg_id": "文物宝库",
+   "logo": "https://live.fanmingming.cn/tv/文物宝库.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.245.180:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "梨园频道",
+   "tvg_id": "梨园频道",
+   "logo": "https://live.fanmingming.cn/tv/梨园频道.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.245.179:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "欢笑剧场",
+   "tvg_id": "欢笑剧场",
+   "logo": "https://live.fanmingming.cn/tv/欢笑剧场.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.66:9000",
+     "fail": 0,
+     "h": 2160,
+     "codec": "hevc",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://1.192.242.60:8188/rtp/239.16.20.39:10390",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://8.138.7.223/tv/migu3.php?id=hxjc",
+     "fail": 0,
+     "h": 720,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "武术世界",
+   "tvg_id": "武术世界",
+   "logo": "https://live.fanmingming.cn/tv/武术世界.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.252.181:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "游戏风云",
+   "tvg_id": "游戏风云",
+   "logo": "https://live.fanmingming.cn/tv/游戏风云.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.71:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://8.138.7.223/tv/migu3.php?id=yxfy",
+     "fail": 0,
+     "h": 720,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "生活时尚",
+   "tvg_id": "生活时尚",
+   "logo": "https://live.fanmingming.cn/tv/生活时尚.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.73:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://39.77.161.195:4002/rtp/239.253.254.99:8000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "电视指南",
+   "tvg_id": "电视指南",
+   "logo": "https://live.fanmingming.cn/tv/电视指南.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.61:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://47.97.252.137:8088/daili/dszn.m3u8?line=0",
+     "fail": 0,
+     "h": 720,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "第一剧场",
+   "tvg_id": "第一剧场",
+   "logo": "https://live.fanmingming.cn/tv/第一剧场.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.49:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://221.7.49.226:50085/tsfile/live/0018_4.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "纪实科教",
+   "tvg_id": "纪实科教",
+   "logo": "https://live.fanmingming.cn/tv/纪实科教.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.65:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "都市剧场",
+   "tvg_id": "都市剧场",
+   "logo": "https://live.fanmingming.cn/tv/都市剧场.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.74:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://39.77.161.195:4002/rtp/239.253.254.98:8000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://27.223.9.202:4001/rtp/239.253.254.98:8000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "金鹰纪实",
+   "tvg_id": "金鹰纪实",
+   "logo": "https://live.fanmingming.cn/tv/金鹰纪实.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.246.110:1234",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "风云剧场",
+   "tvg_id": "风云剧场",
+   "logo": "https://live.fanmingming.cn/tv/风云剧场.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.50:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://183.11.239.36:808/hls/95/index.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "风云足球",
+   "tvg_id": "风云足球",
+   "logo": "https://live.fanmingming.cn/tv/风云足球.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.52:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://183.11.239.36:808/hls/133/index.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "风云音乐",
+   "tvg_id": "风云音乐",
+   "logo": "https://live.fanmingming.cn/tv/风云音乐.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.51:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    },
+    {
+     "url": "http://183.11.239.36:808/hls/99/index.m3u8",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  },
+  {
+   "name": "高尔夫网球",
+   "tvg_id": "高尔夫网球",
+   "logo": "https://live.fanmingming.cn/tv/高尔夫网球.png",
+   "group": "影视·专题",
+   "lines": [
+    {
+     "url": "http://220.169.100.41:10087/udp/239.76.254.62:9000",
+     "fail": 0,
+     "h": 1080,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "trusted": true
+    },
+    {
+     "url": "http://47.97.252.137:8088/daili/gefwq.m3u8?line=0",
+     "fail": 0,
+     "h": 720,
+     "codec": "h264",
+     "last_ok": "2026-12-22 19:47",
+     "added": "2026-12-22 19:42"
+    }
+   ],
+   "searched": "2026-12-22 19:42"
+  }
+ ],
+ "geo": {
+  "kkk.888.3116598.xyz": false,
+  "hbhyjq.ufyct.com:1088": false,
+  "121.199.48.54": true,
+  "h5cdn3.kylintv.tv": false,
+  "123.207.224.130:123": true,
+  "player.cntv.cn": false,
+  "satellitepull.cnr.cn": false,
+  "espanol-liveali.cgtn.com": false,
+  "livessws.hnntv.cn": false,
+  "iptv.catvod.com": false,
+  "sagrad.org:8181": false,
+  "104.152.209.49:8181": false,
+  "113.26.251.182:8009": true,
+  "36.105.100.208:35455": true,
+  "221.7.49.226:50085": true,
+  "120.76.248.139": true,
+  "gslbmgsplive.miguvideo.com": false,
+  "106.59.3.189:55555": true,
+  "60.4.28.142:4000": true,
+  "111.227.173.10:4022": true,
+  "38.75.136.137:98": false,
+  "8.138.7.223": true,
+  "120.238.94.82:9901": true,
+  "198.204.228.26": false,
+  "114.228.118.207:7788": true,
+  "112.64.108.59:7788": true,
+  "120.87.4.25:80": true,
+  "liveplay-srs.voc.com.cn": false,
+  "124.64.217.222:8686": true,
+  "42.237.223.183:8899": true,
+  "27.223.9.202:4001": true,
+  "38.75.136.137:82": false,
+  "shangyan-livod-cdn.cmsrict.com": false,
+  "123.189.36.186:9901": true,
+  "45.192.97.170:8880": false,
+  "cdn.metvbox.stream": false,
+  "0472.org": false,
+  "1.56.158.197:4022": true,
+  "amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv": false,
+  "39.77.159.206:4002": true,
+  "liveflash.sxrtv.com": false,
+  "dxtx.hntv.tv": false,
+  "58.57.40.22:9901": true,
+  "183.94.146.79:9901": true,
+  "dsj.motem.top:8880": false,
+  "cdn.qd.je": false,
+  "123.189.36.86:9901": true,
+  "hzzzz530.com:4022": false,
+  "120.198.86.186:9901": true,
+  "221.226.51.220:50081": true,
+  "www.zyxrmt.cn:8009": false,
+  "vdse.bdstatic.com": false,
+  "tvgslb.hn.chinamobile.com:8089": false,
+  "116.77.33.98:44330": true,
+  "330459.xyz:8188": false,
+  "119.62.24.75:50085": true,
+  "srs.ssws.tv": false,
+  "183.250.156.180:9999": true,
+  "hlsztemgsplive.miguvideo.com:8080": false,
+  "112.99.193.34:9901": true,
+  "123.118.61.80:8686": true,
+  "migu.188766.xyz": false,
+  "175.18.189.238:9902": true,
+  "124.112.188.208:4022": true,
+  "112.123.243.37:50085": true,
+  "120.40.39.246:352": true,
+  "60.2.190.206:4000": true,
+  "120.87.19.109:80": true,
+  "epg.pw": false,
+  "180.213.174.225:9901": true,
+  "118.193.115.2:9901": true,
+  "122.136.195.178:8085": true,
+  "60.4.28.14:8077": true,
+  "php.jdshipin.com": false,
+  "stream.snrtv.com": false,
+  "111.122.65.130:4000": true,
+  "xch819.cn:7788": false,
+  "206.187.210.30": false,
+  "my9.ltd": false,
+  "63.141.230.178:82": false,
+  "223.159.8.164:8099": true,
+  "112.109.206.234:9999": true,
+  "phoneal.qing.mgtv.com": false,
+  "cdn6.cc.cd": false,
+  "111.225.49.168:9901": true,
+  "go.kdsvip.top": false,
+  "183.11.239.36:808": true,
+  "47.97.252.137:8088": true,
+  "120.87.4.9:80": true,
+  "204315.xyz:20204": false,
+  "39.134.61.219": true,
+  "61.162.52.6:8088": true,
+  "223.159.8.53:8099": true,
+  "1.192.242.60:8188": true,
+  "2d026c.tv.netsite.cc": false,
+  "php.jdshipin.com:8880": false,
+  "liveout.xntv.tv": false,
+  "198.204.240.250:82": false,
+  "phonetx.qing.mgtv.com": false,
+  "221.7.175.154:8445": true,
+  "110.40.170.5:8890": true,
+  "59.174.161.9:4022": true,
+  "60.13.52.236:65500": true,
+  "175.24.134.198:1234": true,
+  "107.150.60.122": false,
+  "piccpndali.v.myalicdn.com": false,
+  "183.196.25.171:808": true,
+  "8.134.101.151": true,
+  "101.35.240.114:88": true,
+  "39.134.61.218": true,
+  "14.145.187.183:4022": true,
+  "121.57.88.206:898": true,
+  "play.kankanlive.com": false,
+  "58.56.162.102:4466": true,
+  "english-livebkali.cgtn.com": false,
+  "27.129.145.110:4433": true,
+  "live.264788.xyz": false,
+  "111.196.133.116:20000": true,
+  "124.235.218.154:8800": true,
+  "120.55.49.231:3095": true,
+  "120.238.84.45:9901": true,
+  "39.77.162.173:4002": true,
+  "39.77.161.200:4002": true,
+  "114.241.110.52:85": true,
+  "218.13.170.98:9901": true,
+  "218.77.84.102:85": true,
+  "110.80.17.38:9999": true,
+  "39.77.161.195:4002": true,
+  "180.165.56.206:4022": true,
+  "by4.nty.tv189.cn": false,
+  "173.208.234.146": false,
+  "113.58.6.149:8188": true,
+  "dassby.qqff.top:99": false,
+  "61.138.99.166:10080": true,
+  "222.134.245.16:9901": true,
+  "111.61.236.247:9081": true,
+  "192.151.150.154": false,
+  "112.27.5.218:9901": true,
+  "114.254.36.150:8888": true,
+  "124.90.45.52:9901": true
+ }
+}
