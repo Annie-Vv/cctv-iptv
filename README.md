@@ -1,11 +1,10 @@
 # cctv-iptv
 
-CCTV 订阅与官方节目单（每日自动刷新）。
+国内线路直播订阅（101 个频道）+ 官方央视节目单（每日自动刷新）。
 
-- 订阅（默认，联通优化）：`https://raw.githubusercontent.com/Annie-Vv/cctv-iptv/main/cctv.m3u`
-- 电信：`…/main/cctv-telecom.m3u`　联通：`…/main/cctv-unicom.m3u`　移动：`…/main/cctv-mobile.m3u`
-- 节目单（XMLTV）：`https://raw.githubusercontent.com/Annie-Vv/cctv-iptv/main/cctv-epg.xml`
-- 国内加速：`https://cdn.jsdelivr.net/gh/Annie-Vv/cctv-iptv@main/cctv.m3u`
+- 订阅：`https://cdn.jsdelivr.net/gh/Annie-Vv/cctv-iptv@main/cctv.m3u`
+  （备用：`https://raw.githubusercontent.com/Annie-Vv/cctv-iptv/main/cctv.m3u`）
+- 节目单：`https://raw.githubusercontent.com/Annie-Vv/cctv-iptv/main/cctv-epg.xml`（北京时间每天 04:30 自动更新）
 
-节目单来自央视官方节目单接口，由 GitHub Actions 每天北京时间 04:30 重新生成（昨天至后天，共 4 天）。
-直播线路来自公开的第三方转播源，仅供个人学习研究，可能随时失效。
+分组：央视 / 卫视 / 教育·新闻 / 少儿 / 影视·专题，另有「备用线路」分组。
+所有线路均为国内服务器，无海外线路。cctv-telecom / cctv-unicom / cctv-mobile / cctv-ipv6 目前内容与 cctv.m3u 相同。
