@@ -1,0 +1,30 @@
+name: maintain-lines
+on:
+  schedule:
+    - cron: "15 */6 * * *"   # 每 6 小时（北京时间 02:15 / 08:15 / 14:15 / 20:15）
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: maintain-lines
+  cancel-in-progress: false
+jobs:
+  maintain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python maintain.py
+      - run: |
+          git config user.name "line-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add channels.json STATUS.md cctv*.m3u
+          git diff --cached --quiet && exit 0
+          git commit -m "lines $(TZ=Asia/Shanghai date '+%F %H:%M')"
+          git pull --rebase
+          git push
+          for f in cctv cctv-telecom cctv-unicom cctv-mobile cctv-ipv6; do curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$f.m3u" || true; done
