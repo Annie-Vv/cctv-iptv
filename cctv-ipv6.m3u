@@ -236,7 +236,7 @@ http://220.169.100.41:10087/udp/239.76.245.252:1234
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://live.fanmingming.cn/tv/CCTV17.png" group-title="备用线路",CCTV17 备用
 http://220.169.100.41:10087/udp/239.76.245.238:1234
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.cn/tv/CCTV4K.png" group-title="备用线路",CCTV4K 备用
-http://106.59.3.189:55555/rtp/239.200.200.202:8784
+http://124.235.218.154:8800/rtp/239.37.0.34:5540
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://live.fanmingming.cn/tv/三沙卫视.png" group-title="备用线路",三沙卫视 备用
 http://183.11.239.36:808/hls/76/index.m3u8
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://live.fanmingming.cn/tv/东南卫视.png" group-title="备用线路",东南卫视 备用
@@ -351,8 +351,6 @@ http://39.77.161.195:4002/rtp/239.253.254.98:8000
 http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="https://live.fanmingming.cn/tv/风云剧场.png" group-title="备用线路",风云剧场 备用
 http://183.11.239.36:808/hls/95/index.m3u8
-#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://live.fanmingming.cn/tv/风云足球.png" group-title="备用线路",风云足球 备用
-http://183.11.239.36:808/hls/133/index.m3u8
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://live.fanmingming.cn/tv/风云音乐.png" group-title="备用线路",风云音乐 备用
 http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-logo="https://live.fanmingming.cn/tv/高尔夫网球.png" group-title="备用线路",高尔夫网球 备用
