@@ -2,7 +2,8 @@
 
 CCTV 订阅与官方节目单（每日自动刷新）。
 
-- 订阅：`https://raw.githubusercontent.com/Annie-Vv/cctv-iptv/main/cctv.m3u`
+- 订阅（默认，联通优化）：`https://raw.githubusercontent.com/Annie-Vv/cctv-iptv/main/cctv.m3u`
+- 电信：`…/main/cctv-telecom.m3u`　联通：`…/main/cctv-unicom.m3u`　移动：`…/main/cctv-mobile.m3u`
 - 节目单（XMLTV）：`https://raw.githubusercontent.com/Annie-Vv/cctv-iptv/main/cctv-epg.xml`
 - 国内加速：`https://cdn.jsdelivr.net/gh/Annie-Vv/cctv-iptv@main/cctv.m3u`
 
