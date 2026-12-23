@@ -1,9 +1,9 @@
 {
-  "version": "1.6.0",
-  "build": 9,
-  "minBuild": 9,
+  "version": "1.6.1",
+  "build": 10,
+  "minBuild": 10,
   "force": true,
-  "notes": "• 应用正式更名 NPTV\n• 全新应用图标\n• 默认订阅为空，需在「配置」里自行添加\n• 新增版本更新提醒（有新版本时自动弹窗）",
+  "notes": "• 优化订阅与节目单加载\n• 更新检查改用 NPTV 官方地址",
   "url": "https://github.com/Annie-Vv/NPTV/releases/latest",
   "date": "2026-12-23"
 }
