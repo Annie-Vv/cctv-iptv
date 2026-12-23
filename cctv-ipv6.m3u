@@ -36,7 +36,7 @@ http://220.169.100.41:10087/udp/239.76.253.98:9000
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://live.fanmingming.cn/tv/CCTV17.png" group-title="央视",CCTV17
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.cn/tv/CCTV4K.png" group-title="央视",CCTV4K
-http://220.169.100.41:10087/udp/239.76.254.101:9000
+http://124.235.218.154:8800/rtp/239.37.0.34:5540
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://live.fanmingming.cn/tv/三沙卫视.png" group-title="卫视",三沙卫视
 http://220.169.100.41:10087/udp/239.76.246.74:1234
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://live.fanmingming.cn/tv/东南卫视.png" group-title="卫视",东南卫视
@@ -220,7 +220,7 @@ http://220.169.100.41:10087/udp/239.76.246.157:1234
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://live.fanmingming.cn/tv/CCTV8.png" group-title="备用线路",CCTV8 备用
 http://122.136.195.178:8085/hls/8/index.m3u8
 #EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://live.fanmingming.cn/tv/CCTV9.png" group-title="备用线路",CCTV9 备用
-http://101.35.240.114:88/live.php?id=CCTV9
+http://124.90.45.52:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://live.fanmingming.cn/tv/CCTV10.png" group-title="备用线路",CCTV10 备用
 http://183.94.146.79:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://live.fanmingming.cn/tv/CCTV11.png" group-title="备用线路",CCTV11 备用
@@ -238,7 +238,7 @@ http://27.129.145.110:4433/hls/16/index.m3u8
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://live.fanmingming.cn/tv/CCTV17.png" group-title="备用线路",CCTV17 备用
 http://220.169.100.41:10087/udp/239.76.245.238:1234
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.cn/tv/CCTV4K.png" group-title="备用线路",CCTV4K 备用
-http://124.235.218.154:8800/rtp/239.37.0.34:5540
+http://106.59.3.189:55555/rtp/239.200.200.202:8784
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://live.fanmingming.cn/tv/三沙卫视.png" group-title="备用线路",三沙卫视 备用
 http://183.11.239.36:808/hls/76/index.m3u8
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://live.fanmingming.cn/tv/东南卫视.png" group-title="备用线路",东南卫视 备用
@@ -358,11 +358,11 @@ http://106.57.1.45:55555/rtp/239.200.200.96:8112
 #EXTINF:-1 tvg-id="欢笑剧场" tvg-name="欢笑剧场" tvg-logo="https://live.fanmingming.cn/tv/欢笑剧场.png" group-title="备用线路",欢笑剧场 备用
 http://1.192.242.60:8188/rtp/239.16.20.39:10390
 #EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="https://live.fanmingming.cn/tv/武术世界.png" group-title="备用线路",武术世界 备用
-http://106.57.1.45:55555/rtp/239.200.200.90:8064
+http://124.235.218.154:8800/rtp/239.37.0.227:5540
 #EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://live.fanmingming.cn/tv/游戏风云.png" group-title="备用线路",游戏风云 备用
 http://8.138.7.223/tv/migu3.php?id=yxfy
 #EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://live.fanmingming.cn/tv/生活时尚.png" group-title="备用线路",生活时尚 备用
-http://39.77.161.195:4002/rtp/239.253.254.99:8000
+http://117.9.45.217:4022/rtp/225.1.1.143:5002
 #EXTINF:-1 tvg-id="电视指南" tvg-name="电视指南" tvg-logo="https://live.fanmingming.cn/tv/电视指南.png" group-title="备用线路",电视指南 备用
 http://47.97.252.137:8088/daili/dszn.m3u8?line=0
 #EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="https://live.fanmingming.cn/tv/第一剧场.png" group-title="备用线路",第一剧场 备用
