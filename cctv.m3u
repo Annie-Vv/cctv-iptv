@@ -324,7 +324,7 @@ http://220.169.109.72:802/udp/239.76.253.134:9000
 #EXTINF:-1 tvg-id="凤凰卫视资讯台" tvg-name="凤凰卫视资讯台" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="备用线路",凤凰卫视资讯台 备用
 http://220.169.109.72:802/udp/239.76.253.135:9000
 #EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://live.fanmingming.cn/tv/动漫秀场.png" group-title="备用线路",动漫秀场 备用
-http://39.77.161.195:4002/rtp/239.253.254.115:8000
+http://27.223.9.202:4001/rtp/239.253.254.115:8000
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://live.fanmingming.cn/tv/卡酷少儿.png" group-title="备用线路",卡酷少儿 备用
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KAKU/G_KAKU.m3u8
 #EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://live.fanmingming.cn/tv/哈哈炫动.png" group-title="备用线路",哈哈炫动 备用
@@ -363,10 +363,12 @@ http://111.61.236.247:9081/hls/67/index.m3u8
 http://112.225.12.74:22222/rtp/239.253.254.141:8000
 #EXTINF:-1 tvg-id="梨园频道" tvg-name="梨园频道" tvg-logo="https://live.fanmingming.cn/tv/梨园频道.png" group-title="备用线路",梨园频道 备用
 http://171.83.41.65:4022/rtp/239.69.1.33:9838
+#EXTINF:-1 tvg-id="欢笑剧场" tvg-name="欢笑剧场" tvg-logo="https://live.fanmingming.cn/tv/欢笑剧场.png" group-title="备用线路",欢笑剧场 备用
+http://8.138.7.223/tv/migu3.php?id=hxjc
 #EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="https://live.fanmingming.cn/tv/武术世界.png" group-title="备用线路",武术世界 备用
 http://112.225.12.74:22222/rtp/239.253.254.140:8000
 #EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://live.fanmingming.cn/tv/游戏风云.png" group-title="备用线路",游戏风云 备用
-http://118.79.7.3:6000/rtp/226.0.2.78:8536
+http://1.192.243.95:8188/rtp/239.16.20.112:11120
 #EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://live.fanmingming.cn/tv/生活时尚.png" group-title="备用线路",生活时尚 备用
 http://27.223.9.202:4001/rtp/239.253.254.99:8000
 #EXTINF:-1 tvg-id="电视指南" tvg-name="电视指南" tvg-logo="https://live.fanmingming.cn/tv/电视指南.png" group-title="备用线路",电视指南 备用
